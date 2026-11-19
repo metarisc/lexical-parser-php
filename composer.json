@@ -1,25 +1,39 @@
 {
     "name": "metarisc-odt/lexical-parser",
 
-    "description": "A lexical parser.",
+    "description": "Convertit le JSON de l'éditeur Lexical en documents OpenDocument Text (ODT).",
+
+    "keywords": ["lexical", "odt", "opendocument", "converter"],
 
     "autoload": {
         "psr-4": {
             "Metarisc\\LexicalParser\\": "src/"
         }
     },
-    
+
+    "autoload-dev": {
+        "psr-4": {
+            "Metarisc\\LexicalParser\\Tests\\": "tests/"
+        }
+    },
+
     "require": {
+        "php": "^8.2",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "ext-mbstring": "*",
         "nelexa/zip": "^4.0"
     },
-    
+
     "require-dev": {
         "kdubuc/php-cs-fixer-rules": "^1.0",
         "symfony/var-dumper": "^7.1",
-        "vimeo/psalm": "^5.26"
+        "vimeo/psalm": "^5.26",
+        "phpunit/phpunit": "^10.5"
     },
-    
+
     "scripts": {
+        "test": "php vendor/bin/phpunit",
         "fix-cs": "php vendor/bin/php-cs-fixer fix --config=vendor/kdubuc/php-cs-fixer-rules/php-cs-fixer.php",
         "analyze": "php vendor/bin/psalm --no-cache"
     },

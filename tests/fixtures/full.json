@@ -1,0 +1,404 @@
+{
+  "root": {
+    "type": "root",
+    "version": 1,
+    "format": "",
+    "indent": 0,
+    "direction": "ltr",
+    "children": [
+      {
+        "type": "heading",
+        "tag": "h1",
+        "format": "center",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Rapport de test", "format": 0, "style": "", "mode": "normal", "detail": 0, "version": 1 }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Texte ", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "gras", "format": 1, "style": "", "version": 1 },
+          { "type": "text", "text": ", ", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "italique souligné", "format": 10, "style": "", "version": 1 },
+          { "type": "text", "text": ", ", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "barré", "format": 4, "style": "", "version": 1 },
+          { "type": "text", "text": ", ", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "code inline", "format": 16, "style": "", "version": 1 },
+          { "type": "text", "text": ", H", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "2", "format": 32, "style": "", "version": 1 },
+          { "type": "text", "text": "O, E=mc", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "2", "format": 64, "style": "", "version": 1 },
+          { "type": "text", "text": ", ", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "surligné", "format": 128, "style": "", "version": 1 },
+          { "type": "text", "text": ", ", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "rouge sur jaune", "format": 0, "style": "color: rgb(255, 0, 0); background-color: #ff0; font-size: 20px", "version": 1 },
+          { "type": "text", "text": ", trois   espaces", "format": 0, "style": "", "version": 1 },
+          { "type": "linebreak", "version": 1 },
+          { "type": "text", "text": "Après le saut de ligne", "format": 0, "style": "", "version": 1 },
+          { "type": "tab", "text": "\t", "format": 0, "style": "", "version": 1 },
+          { "type": "text", "text": "après une tabulation", "format": 0, "style": "", "version": 1 }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Voir ", "format": 0, "style": "", "version": 1 },
+          {
+            "type": "link",
+            "url": "https://lexical.dev",
+            "target": "_blank",
+            "rel": "noreferrer",
+            "title": null,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "le site de Lexical", "format": 0, "style": "", "version": 1 }
+            ]
+          },
+          { "type": "text", "text": ", ", "format": 0, "style": "", "version": 1 },
+          {
+            "type": "autolink",
+            "url": "https://example.com",
+            "target": null,
+            "rel": null,
+            "title": null,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "https://example.com", "format": 0, "style": "", "version": 1 }
+            ]
+          },
+          { "type": "text", "text": " et ", "format": 0, "style": "", "version": 1 },
+          {
+            "type": "link",
+            "url": "javascript:alert(1)",
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "un lien dangereux", "format": 0, "style": "", "version": 1 }
+            ]
+          },
+          { "type": "text", "text": ".", "format": 0, "style": "", "version": 1 }
+        ]
+      },
+      {
+        "type": "heading",
+        "tag": "h5",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Titre de niveau 5", "format": 0, "style": "", "version": 1 }
+        ]
+      },
+      {
+        "type": "quote",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Une citation importante.", "format": 0, "style": "", "version": 1 }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "javascript",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "code-highlight", "text": "const", "highlightType": "keyword", "format": 0, "style": "", "version": 1 },
+          { "type": "code-highlight", "text": " a = 1;", "format": 0, "style": "", "version": 1 },
+          { "type": "linebreak", "version": 1 },
+          { "type": "code-highlight", "text": "return", "highlightType": "keyword", "format": 0, "style": "", "version": 1 },
+          { "type": "code-highlight", "text": " a;", "format": 0, "style": "", "version": 1 }
+        ]
+      },
+      {
+        "type": "list",
+        "listType": "bullet",
+        "start": 1,
+        "tag": "ul",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          {
+            "type": "listitem",
+            "value": 1,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "Premier élément avec du ", "format": 0, "style": "", "version": 1 },
+              { "type": "text", "text": "gras", "format": 1, "style": "", "version": 1 }
+            ]
+          },
+          {
+            "type": "listitem",
+            "value": 2,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              {
+                "type": "list",
+                "listType": "number",
+                "start": 1,
+                "tag": "ol",
+                "format": "",
+                "indent": 0,
+                "direction": "ltr",
+                "version": 1,
+                "children": [
+                  {
+                    "type": "listitem",
+                    "value": 1,
+                    "format": "",
+                    "indent": 1,
+                    "direction": "ltr",
+                    "version": 1,
+                    "children": [
+                      { "type": "text", "text": "Sous-élément numéroté", "format": 0, "style": "", "version": 1 }
+                    ]
+                  },
+                  {
+                    "type": "listitem",
+                    "value": 2,
+                    "format": "",
+                    "indent": 1,
+                    "direction": "ltr",
+                    "version": 1,
+                    "children": [
+                      { "type": "text", "text": "Avec un ", "format": 0, "style": "", "version": 1 },
+                      {
+                        "type": "link",
+                        "url": "https://lexical.dev/docs",
+                        "format": "",
+                        "indent": 0,
+                        "direction": "ltr",
+                        "version": 1,
+                        "children": [
+                          { "type": "text", "text": "lien", "format": 0, "style": "", "version": 1 }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listitem",
+            "value": 2,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "Troisième élément", "format": 0, "style": "", "version": 1 }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "listType": "number",
+        "start": 3,
+        "tag": "ol",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          {
+            "type": "listitem",
+            "value": 3,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "Liste qui commence à trois", "format": 0, "style": "", "version": 1 }
+            ]
+          },
+          {
+            "type": "listitem",
+            "value": 4,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "Quatre", "format": 0, "style": "", "version": 1 }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "listType": "check",
+        "start": 1,
+        "tag": "ul",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          {
+            "type": "listitem",
+            "checked": true,
+            "value": 1,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "Tâche terminée", "format": 0, "style": "", "version": 1 }
+            ]
+          },
+          {
+            "type": "listitem",
+            "checked": false,
+            "value": 2,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "text", "text": "Tâche à faire", "format": 0, "style": "", "version": 1 }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "colWidths": [150, 300, 150],
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          {
+            "type": "tablerow",
+            "height": 0,
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "tablecell", "headerState": 1, "colSpan": 1, "rowSpan": 1, "backgroundColor": null, "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "Colonne A", "format": 0, "style": "", "version": 1 } ] } ] },
+              { "type": "tablecell", "headerState": 1, "colSpan": 1, "rowSpan": 1, "backgroundColor": null, "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "Colonne B", "format": 0, "style": "", "version": 1 } ] } ] },
+              { "type": "tablecell", "headerState": 1, "colSpan": 1, "rowSpan": 1, "backgroundColor": null, "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "Colonne C", "format": 0, "style": "", "version": 1 } ] } ] }
+            ]
+          },
+          {
+            "type": "tablerow",
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "tablecell", "headerState": 0, "colSpan": 2, "rowSpan": 1, "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "center", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "Fusion horizontale (A+B)", "format": 0, "style": "", "version": 1 } ] } ] },
+              { "type": "tablecell", "headerState": 0, "colSpan": 1, "rowSpan": 2, "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "Fusion verticale", "format": 0, "style": "", "version": 1 } ] } ] }
+            ]
+          },
+          {
+            "type": "tablerow",
+            "format": "",
+            "indent": 0,
+            "direction": "ltr",
+            "version": 1,
+            "children": [
+              { "type": "tablecell", "headerState": 0, "colSpan": 1, "rowSpan": 1, "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "x", "format": 0, "style": "", "version": 1 } ] } ] },
+              { "type": "tablecell", "headerState": 0, "colSpan": 1, "rowSpan": 1, "backgroundColor": "#d0f0d0", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [ { "type": "text", "text": "y (fond vert)", "format": 0, "style": "", "version": 1 } ] } ] }
+            ]
+          }
+        ]
+      },
+      { "type": "horizontalrule", "version": 1 },
+      {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Image : ", "format": 0, "style": "", "version": 1 },
+          {
+            "type": "image",
+            "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAIAAABwJOjsAAAAJElEQVR4nGOQqzgxIIhh1OJRi0ctHrV41OJRi0ctHrV45FgMANKERf3299BBAAAAAElFTkSuQmCC",
+            "altText": "Rectangle bleu",
+            "width": 200,
+            "height": "inherit",
+            "maxWidth": 500,
+            "showCaption": false,
+            "version": 1
+          }
+        ]
+      },
+      {
+        "type": "collapsible-container",
+        "open": true,
+        "version": 1,
+        "children": [
+          {
+            "type": "collapsible-content",
+            "version": 1,
+            "children": [
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "direction": "ltr",
+                "version": 1,
+                "children": [
+                  { "type": "text", "text": "Contenu d'un nœud personnalisé avec ", "format": 0, "style": "", "version": 1 },
+                  { "type": "mark", "ids": ["c1"], "version": 1, "children": [ { "type": "text", "text": "un commentaire", "format": 2, "style": "", "version": 1 } ] },
+                  { "type": "text", "text": " et ", "format": 0, "style": "", "version": 1 },
+                  { "type": "hashtag", "text": "#hashtag", "format": 0, "style": "", "version": 1 }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      { "type": "page-break", "version": 1 },
+      {
+        "type": "paragraph",
+        "format": "justify",
+        "indent": 2,
+        "direction": "ltr",
+        "version": 1,
+        "children": [
+          { "type": "text", "text": "Paragraphe justifié et indenté de deux niveaux, sur une nouvelle page. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.", "format": 0, "style": "", "version": 1 }
+        ]
+      },
+      { "type": "paragraph", "format": "", "indent": 0, "direction": "ltr", "version": 1, "children": [] }
+    ]
+  }
+}

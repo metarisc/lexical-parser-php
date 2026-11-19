@@ -10,10 +10,12 @@ class ListNode extends ElementNode
 {
     private const TYPE = 'list';
     private ?string $listType;
+    private int $start;
 
     public function __construct(array $data)
     {
-        $this->listType = $data['listType'] ?? null;
+        $this->listType = isset($data['listType']) && \is_string($data['listType']) ? $data['listType'] : null;
+        $this->start    = isset($data['start']) && is_numeric($data['start']) ? (int) $data['start'] : 1;
         $this->style    = new Style($data, self::TYPE);
     }
 
@@ -25,6 +27,14 @@ class ListNode extends ElementNode
     public function getListType() : ?string
     {
         return $this->listType;
+    }
+
+    /**
+     * Premier numéro d'une liste numérotée.
+     */
+    public function getStart() : int
+    {
+        return $this->start;
     }
 
     public function getType() : string
