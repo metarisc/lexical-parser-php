@@ -9,11 +9,14 @@ use Metarisc\LexicalParser\Renderer\RendererInterface;
 class ListItemNode extends ElementNode
 {
     public const TYPE = 'list-item';
-    public ?string $isChecked;
+    /** État de la case pour les listes de type "check" (null hors check list) */
+    public ?bool $isChecked;
+    private ?int $value;
 
     public function __construct(array $data)
     {
-        $this->isChecked = $data['checked'] ?? null;
+        $this->isChecked = isset($data['checked']) ? (bool) $data['checked'] : null;
+        $this->value     = isset($data['value']) && is_numeric($data['value']) ? (int) $data['value'] : null;
         $this->style     = new Style($data, self::TYPE);
     }
 
@@ -27,8 +30,13 @@ class ListItemNode extends ElementNode
         return self::TYPE;
     }
 
-    public function isChecked() : ?string
+    public function isChecked() : ?bool
     {
         return $this->isChecked;
+    }
+
+    public function getValue() : ?int
+    {
+        return $this->value;
     }
 }

@@ -6,40 +6,44 @@ enum TextFormat : string
 {
     case BOLD          = 'bold';
     case ITALIC        = 'italic';
-    case UNDERLINE     = 'underline';
     case STRIKETHROUGH = 'strikethrough';
+    case UNDERLINE     = 'underline';
+    case CODE          = 'code';
+    case SUBSCRIPT     = 'subscript';
+    case SUPERSCRIPT   = 'superscript';
+    case HIGHLIGHT     = 'highlight';
+
+    /**
+     * Bits utilisés par Lexical pour chaque format (TEXT_TYPE_TO_FORMAT dans lexical/LexicalConstants).
+     */
+    private const FLAGS = [
+        1 => self::BOLD,
+        2 => self::ITALIC,
+        4 => self::STRIKETHROUGH,
+        8 => self::UNDERLINE,
+        16 => self::CODE,
+        32 => self::SUBSCRIPT,
+        64 => self::SUPERSCRIPT,
+        128 => self::HIGHLIGHT,
+    ];
 
     /**
      * Décode les flags binaires du format texte Lexical.
-     *
-     * Lexical utilise des bitwise flags :
-     * - 1 (0b0001) = Bold
-     * - 2 (0b0010) = Italic
-     * - 4 (0b0100) = Strikethrough
-     * - 8 (0b1000) = Underline
      *
      * Exemple : 9 = 1 + 8 = Bold + Underline
      *
      * @param int $flags Le nombre représentant les formats combinés
      *
-     * @return TextFormat[] Tableau des formats de texte actifs
+     * @return list<TextFormat> Tableau des formats de texte actifs
      */
     public static function parseTextFormatFlags(int $flags) : array
     {
         $formats = [];
 
-        // Vérifier chaque bit
-        if ($flags & 1) {
-            $formats[] = TextFormat::BOLD;
-        }
-        if ($flags & 2) {
-            $formats[] = TextFormat::ITALIC;
-        }
-        if ($flags & 4) {
-            $formats[] = TextFormat::STRIKETHROUGH;
-        }
-        if ($flags & 8) {
-            $formats[] = TextFormat::UNDERLINE;
+        foreach (self::FLAGS as $bit => $format) {
+            if ($flags & $bit) {
+                $formats[] = $format;
+            }
         }
 
         return $formats;

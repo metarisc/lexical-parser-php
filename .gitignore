@@ -4,3 +4,6 @@ vendor
 .idea
 .DS_Store
 Thumbs.db
+.phpunit.cache
+examples/*.odt
+examples/*.pdf

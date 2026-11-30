@@ -4,5 +4,8 @@ namespace Metarisc\LexicalParser\Converter;
 
 interface ConverterInterface
 {
-    public function convert(string $json_ast, array $config) : string;
+    /**
+     * @param array{output_format?: string} $config
+     */
+    public function convert(string $json_ast, array $config = []) : string;
 }
